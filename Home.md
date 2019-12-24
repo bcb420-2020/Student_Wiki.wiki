@@ -6,6 +6,6 @@ This repository wiki will be the main location for wiki updates by students in t
 
 ## Student Pages
 
-| Student Name | Link to Wiki | Link to Journal |
+| Student Name | Link to Wiki/Journal | Link to Repo |
 | --- | --- | --- |
-| Example Student | | | 
+| Example Student |https://github.com/bcb420-2020/ExampleStudent/wiki | https://github.com/bcb420-2020/ExampleStudent| 
