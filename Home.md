@@ -9,3 +9,9 @@ This repository wiki will be the main location for wiki updates by students in t
 | Student Name | Link to Wiki/Journal | Link to Repo |
 | --- | --- | --- |
 | Example Student |https://github.com/bcb420-2020/ExampleStudent/wiki | https://github.com/bcb420-2020/ExampleStudent| 
+
+## Assignment #1 - Sign up page
+
+| Student Name | GEO ID and link | Dataset Name |
+| --- | --- | --- |
+| Example Student |  | | 
