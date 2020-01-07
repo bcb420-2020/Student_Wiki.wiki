@@ -9,6 +9,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Student Name | Link to Wiki/Journal | Link to Repo |
 | --- | --- | --- |
 | Example Student |https://github.com/bcb420-2020/ExampleStudent/wiki | https://github.com/bcb420-2020/ExampleStudent| 
+| Mit Patel | https://github.com/bcb420-2020/student_mitp19/wiki | https://github.com/bcb420-2020/student_mitp19 |
 
 ## Assignment #1 - Sign up page
 
