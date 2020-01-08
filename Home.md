@@ -12,6 +12,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mit Patel | https://github.com/bcb420-2020/student_mitp19/wiki | https://github.com/bcb420-2020/student_mitp19 |
 | Dianna McAllister | https://github.com/bcb420-2020/student_diannamcallister/wiki | https://github.com/bcb420-2020/student_diannamcallister |
 | Shiyun Tang | https://github.com/bcb420-2020/student_sealigu/wiki | https://github.com/bcb420-2020/student_sealigu |
+| Yining Ding | https://github.com/bcb420-2020/student_helen307/wiki | https://github.com/bcb420-2020/student_helen307 |
 
 ## Assignment #1 - Sign up page
 
