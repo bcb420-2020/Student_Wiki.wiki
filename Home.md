@@ -16,6 +16,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Sotaro Hirai | https://github.com/bcb420-2020/student_sotaro0214/wiki | https://github.com/bcb420-2020/student_sotaro0214 |
 | Bihan Zhu | https://github.com/bcb420-2020/student_Norisama/wiki | https://github.com/bcb420-2020/student_Norisama |
 | Dong Hoon Han | https://github.com/bcb420-2020/student_Crystalizeee-/wiki | https://github.com/bcb420-2020/student_Crystalizeee- |
+| Jongmin Lim | https://github.com/bcb420-2020/student_jmlim2/wiki | https://github.com/bcb420-2020/student_jmlim2 |
 
 ## Assignment #1 - Sign up page
 
