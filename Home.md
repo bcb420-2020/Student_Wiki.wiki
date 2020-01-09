@@ -21,6 +21,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Michael Apostolides | https://github.com/bcb420-2020/student_apostonaut/wiki | https://github.com/bcb420-2020/student_apostonaut |
 | Chris Fernandez|https://github.com/bcb420-2020/student_c-fern/wiki| https://github.com/bcb420-2020/student_c-fern |
 | Gang Peng|https://github.com/bcb420-2020/student_Kevinpen/wiki| https://github.com/bcb420-2020/student_Kevinpen|
+| Jiayan Wang|https://github.com/bcb420-2020/student_dxjasmine/wiki| https://github.com/bcb420-2020/student_dxjasmine|
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
