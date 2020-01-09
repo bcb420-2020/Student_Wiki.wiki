@@ -18,6 +18,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dong Hoon Han | https://github.com/bcb420-2020/student_Crystalizeee-/wiki | https://github.com/bcb420-2020/student_Crystalizeee- |
 | Jongmin Lim | https://github.com/bcb420-2020/student_jmlim2/wiki | https://github.com/bcb420-2020/student_jmlim2 |
 | Minh An Ho | https://github.com/bcb420-2020/student_minhanho/wiki | https://github.com/bcb420-2020/student_minhanho |
+| Michael Apostolides | https://github.com/bcb420-2020/student_apostonaut/wiki | https://github.com/bcb420-2020/student_apostonaut |
 
 ## Assignment #1 - Sign up page
 
