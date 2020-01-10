@@ -32,7 +32,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dae-Won (Sean) Gong | https://github.com/bcb420-2020/student_sgong101/wiki | https://github.com/bcb420-2020/student_sgong101 |
 | Joshua Efe | https://github.com/bcb420-2020/student_joshua/wiki | https://github.com/bcb420-2020/student_joshua |
 | Bruno Pereira | https://github.com/bcb420-2020/student_brucosper/wiki | https://github.com/bcb420-2020/student_brucosper |
-
+| Luke Zhang | https://github.com/bcb420-2020/student_LZhang98/wiki | https://github.com/bcb420-2020/student_LZhang98 |
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
