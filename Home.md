@@ -28,6 +28,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Daniel Fusca |https://github.com/bcb420-2020/student_fuscada2/wiki| https://github.com/bcb420-2020/student_fuscada2|
 | Yuexin Yu |https://github.com/bcb420-2020/student_MichelleMengzhi/wiki| https://github.com/bcb420-2020/student_MichelleMengzhi|
 | Yi Fei Huang |https://github.com/bcb420-2020/student_hyf97ca/wiki| https://github.com/bcb420-2020/student_hyf97ca|
+| Justin Chee | https://github.com/bcb420-2020/student_cheejus2/wiki | https://github.com/bcb420-2020/student_cheejus2 |
 
 ## Assignment #1 - Sign up page
 
