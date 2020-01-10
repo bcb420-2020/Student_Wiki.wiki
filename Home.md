@@ -24,6 +24,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiayan Wang|https://github.com/bcb420-2020/student_dxjasmine/wiki| https://github.com/bcb420-2020/student_dxjasmine|
 | Darren Chan |https://github.com/bcb420-2020/student_DC123456789/wiki| https://github.com/bcb420-2020/student_DC123456789|
 | Luka Trkla |https://github.com/bcb420-2020/student_lukatrkla/wiki| https://github.com/bcb420-2020/student_lukatrkla|
+| Fanxing Bu |https://github.com/bcb420-2020/student_LoadingBFX/wiki| https://github.com/bcb420-2020/student_LoadingBFX|
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
