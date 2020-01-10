@@ -23,6 +23,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Gang Peng|https://github.com/bcb420-2020/student_Kevinpen/wiki| https://github.com/bcb420-2020/student_Kevinpen|
 | Jiayan Wang|https://github.com/bcb420-2020/student_dxjasmine/wiki| https://github.com/bcb420-2020/student_dxjasmine|
 | Darren Chan |https://github.com/bcb420-2020/student_DC123456789/wiki| https://github.com/bcb420-2020/student_DC123456789|
+| Luka Trkla |https://github.com/bcb420-2020/student_lukatrkla/wiki| https://github.com/bcb420-2020/student_lukatrkla|
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
