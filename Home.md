@@ -30,6 +30,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yi Fei Huang |https://github.com/bcb420-2020/student_hyf97ca/wiki| https://github.com/bcb420-2020/student_hyf97ca|
 | Justin Chee | https://github.com/bcb420-2020/student_cheejus2/wiki | https://github.com/bcb420-2020/student_cheejus2 |
 | Dae-Won (Sean) Gong | https://github.com/bcb420-2020/student_sgong101/wiki | https://github.com/bcb420-2020/student_sgong101 |
+| Joshua Efe | https://github.com/bcb420-2020/student_joshua/wiki | https://github.com/bcb420-2020/student_joshua |
 
 ## Assignment #1 - Sign up page
 
