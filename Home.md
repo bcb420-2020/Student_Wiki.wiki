@@ -34,6 +34,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Bruno Pereira | https://github.com/bcb420-2020/student_brucosper/wiki | https://github.com/bcb420-2020/student_brucosper |
 | Luke Zhang | https://github.com/bcb420-2020/student_LZhang98/wiki | https://github.com/bcb420-2020/student_LZhang98 |
 | Haoan Wang | https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Haoan-Wang's-Course-Journal| https://github.com/bcb420-2020/student_wangtiananyiyi|
+| Joelle Jee | https://github.com/bcb420-2020/student_JoelleJee/wiki | https://github.com/bcb420-2020/student_JoelleJee|
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
