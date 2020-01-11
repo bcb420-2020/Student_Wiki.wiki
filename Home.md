@@ -37,6 +37,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Haoan Wang | https://github.com/bcb420-2020/student_wangtiananyiyi/wiki | https://github.com/bcb420-2020/student_wangtiananyiyi|
 | Joelle Jee | https://github.com/bcb420-2020/student_JoelleJee/wiki | https://github.com/bcb420-2020/student_JoelleJee|
 | Yuhan Hu | https://github.com/bcb420-2020/student_HU-YH/wiki | https://github.com/bcb420-2020/student_HU-YH
+| Arshia Mahmoodi| https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki | https://github.com/bcb420-2020/student_ArshiaMahmoodi |
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
