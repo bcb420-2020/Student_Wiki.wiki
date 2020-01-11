@@ -9,6 +9,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Student Name | Link to Wiki/Journal | Link to Repo |
 | --- | --- | --- |
 | Example Student |https://github.com/bcb420-2020/ExampleStudent/wiki | https://github.com/bcb420-2020/ExampleStudent| 
+| Dina Issakova | https://github.com/bcb420-2020/student_dinaIssakova/wiki | https://github.com/bcb420-2020/student_dinaIssakova |
 | Mit Patel | https://github.com/bcb420-2020/student_mitp19/wiki | https://github.com/bcb420-2020/student_mitp19 |
 | Dianna McAllister | https://github.com/bcb420-2020/student_diannamcallister/wiki | https://github.com/bcb420-2020/student_diannamcallister |
 | Shiyun Tang | https://github.com/bcb420-2020/student_sealigu/wiki | https://github.com/bcb420-2020/student_sealigu |
