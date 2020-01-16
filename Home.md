@@ -41,6 +41,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Priyanka Narasimhan| https://github.com/bcb420-2020/student_narasi15/wiki | https://github.com/bcb420-2020/student_narasi15 |
 | Emily Ayala | https://github.com/bcb420-2020/student_ayalaemmylou/wiki | https://github.com/bcb420-2020/student_ayalaemmylou |
 | Alison Wu | https://github.com/bcb420-2020/student_alisonwu19/wiki | https://github.com/bcb420-2020/student_alisonwu19 |
+| Yiqiu Tang | https://github.com/bcb420-2020/student_yiqiutang-/wiki | https://github.com/bcb420-2020/student_yiqiutang- |
 ## Assignment #1 - Sign up page
 
 | Student Name | GEO ID and link | Dataset Name |
