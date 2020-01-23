@@ -47,5 +47,5 @@ This repository wiki will be the main location for wiki updates by students in t
 | Student Name | GEO ID and link | Dataset Name | Notes from RI or OW |
 | --- | --- | --- | --- |
 | Example Student | [GSE70072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072) | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer | |
-| Mit Patel | [GSE49800](https://www.ncbi.nlm.nih.gov/geoprofiles/123249839) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | **Please specify the series number not the geoprofile number.  It should be something like GSE######** |
+| Mit Patel | [GSE49800](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49800) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | **Please specify the series number not the geoprofile number.  It should be something like GSE######** |
 | Shiyun Tang | [GSE128351](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128351) | Tumor suppressor SMARCB1 suppresses super-enhancers to govern hESC lineage determination |  |
