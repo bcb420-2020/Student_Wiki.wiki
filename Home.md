@@ -44,7 +44,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yiqiu Tang | https://github.com/bcb420-2020/student_yiqiutang-/wiki | https://github.com/bcb420-2020/student_yiqiutang- |
 ## Assignment #1 - Sign up page
 
-| Student Name | GEO ID and link | Dataset Name |
-| --- | --- | --- |
-| Example Student |  | | 
-| Mit Patel | [123249839](https://www.ncbi.nlm.nih.gov/geoprofiles/123249839) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes
+| Student Name | GEO ID and link | Dataset Name | Notes from RI or OW |
+| --- | --- | --- | --- |
+| Example Student | [GSE70072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072) | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer | |
+| Mit Patel | [123249839](https://www.ncbi.nlm.nih.gov/geoprofiles/123249839) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | Please species the series number not the geoprofile number.  It should be something like GSE###### |
