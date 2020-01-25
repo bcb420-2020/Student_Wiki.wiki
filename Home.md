@@ -51,3 +51,4 @@ This repository wiki will be the main location for wiki updates by students in t
 | Shiyun Tang | [GSE93759](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93759) | UBR7 is a novel E3 ubiquitin ligase for H2BK120 and acts as a tumor-suppressor in breast cancer |  |
 | Bruno Pereira | [GSE31729](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31729) | Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients
  |  |
+| Yining Ding | [GSE58434](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58434) | Fatal Asthma vs. Control Human Airway Smooth Muscle Transcriptome Changes in Response to Vitamin D or Albuterol |  |
