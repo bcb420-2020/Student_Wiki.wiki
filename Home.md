@@ -48,7 +48,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | --- | --- | --- | --- |
 | Example Student | [GSE70072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072) | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer | |
 | Mit Patel | [GSE49800](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49800) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | |
-| Shiyun Tang | [GSE93759](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE93759) | UBR7 is a novel E3 ubiquitin ligase for H2BK120 and acts as a tumor-suppressor in breast cancer |  |
+| Shiyun Tang | [GSE117951](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117951) | The thyroid hormone receptor β inhibits self-renewal capacity of breast cancer stem cells |  |
 | Bruno Pereira | [GSE31729](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31729) | Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients|  |
 | Yining Ding | [GSE76326](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76326) | Role of OSGIN1 in Mediating Smoking-induced Autophagy in the Human Airway Epithelium [RNA-Seq] |  |
 | Gang Peng | [GSE109161](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109161) | 	Comparison of transcriptional changes after CD28/CD3z and 4-1BB/CD3z chimeric antigen receptor ligation|  |
