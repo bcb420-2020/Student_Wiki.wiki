@@ -47,12 +47,12 @@ This repository wiki will be the main location for wiki updates by students in t
 | Student Name | GEO ID and link | Dataset Name | Notes from RI or OW |
 | --- | --- | --- | --- |
 | Example Student | [GSE70072](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072) | Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer | |
-| Mit Patel | [GSE49800](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49800) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | |
-| Shiyun Tang | [GSE117951](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117951) | The thyroid hormone receptor β inhibits self-renewal capacity of breast cancer stem cells |  |
-| Bruno Pereira | [GSE31729](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31729) | Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients|  |
-| Yining Ding | [GSE76326](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76326) | Role of OSGIN1 in Mediating Smoking-induced Autophagy in the Human Airway Epithelium [RNA-Seq] |  |
-| Gang Peng | [GSE109161](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109161) | 	Comparison of transcriptional changes after CD28/CD3z and 4-1BB/CD3z chimeric antigen receptor ligation|  |
-| Dina Issakova | [GSE77938](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77938) | 	Comparison of transcriptional changes in human corneas with and without keratoconus, a common cause of nearsightedness|  |
-| Yiqiu Tang | [GSE107637](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637) | RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer ||
-| Dong Hoon Han | [GSE109485](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109485) |  	Anti-PD-1/anti-CTLA-4 efficacy in melanoma brain metastases depends on extracranial disease and augmentation of CD8+ T cell trafficking ||
-| Jongmin Lim| [GSE116124](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi) | Patient-Specific iPSC-Derived Astrocytes Contribute to Non-Cell-Autonomous Neurodegeneration in Parkinson’s Disease||
+| Mit Patel | [GSE49800](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49800) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | Does this data set have processed data or only RAW? |
+| Shiyun Tang | [GSE117951](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117951) | The thyroid hormone receptor β inhibits self-renewal capacity of breast cancer stem cells | Does this data set have processed data or only RAW? |
+| Bruno Pereira | [GSE31729](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31729) | Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients| &#x2713; |
+| Yining Ding | [GSE76326](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76326) | Role of OSGIN1 in Mediating Smoking-induced Autophagy in the Human Airway Epithelium [RNA-Seq] | Does this data set have processed data or only RAW? |
+| Gang Peng | [GSE109161](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109161) | 	Comparison of transcriptional changes after CD28/CD3z and 4-1BB/CD3z chimeric antigen receptor ligation| Does this data set have processed data or only RAW? |
+| Dina Issakova | [GSE77938](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77938) | 	Comparison of transcriptional changes in human corneas with and without keratoconus, a common cause of nearsightedness| &#x2713; |
+| Yiqiu Tang | [GSE107637](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637) | RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer | &#x2713;|
+| Dong Hoon Han | [GSE109485](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109485) |  	Anti-PD-1/anti-CTLA-4 efficacy in melanoma brain metastases depends on extracranial disease and augmentation of CD8+ T cell trafficking |  Is this Human? |
+| Jongmin Lim| [GSE116124](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116124) | Patient-Specific iPSC-Derived Astrocytes Contribute to Non-Cell-Autonomous Neurodegeneration in Parkinson’s Disease| &#x2713; |
