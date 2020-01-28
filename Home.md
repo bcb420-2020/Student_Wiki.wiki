@@ -60,4 +60,4 @@ This repository wiki will be the main location for wiki updates by students in t
 | Michael Apostolides| [GSE77108](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77108) | HDAC inhibitor SAHA reverses inflammatory gene expression in diabetic endothelial cells| 
 | Dianna McAllister| [GSE66306](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66306) || 
 | Justin Chee | [GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972) | Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes |
-
+| Yuexin Yu | [GSE66486](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66486) | Response of IRF7-deficient peripheral blood mononuclear cells to pH1N1 influenza virus infection |
