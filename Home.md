@@ -56,5 +56,5 @@ This repository wiki will be the main location for wiki updates by students in t
 | Yiqiu Tang | [GSE107637](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637) | RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer | &#x2713;|
 | Dong Hoon Han | [GSE109485](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109485) |  	Anti-PD-1/anti-CTLA-4 efficacy in melanoma brain metastases depends on extracranial disease and augmentation of CD8+ T cell trafficking |  Is this Human? |
 | Jongmin Lim| [GSE116124](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116124) | Patient-Specific iPSC-Derived Astrocytes Contribute to Non-Cell-Autonomous Neurodegeneration in Parkinson’s Disease| &#x2713; |
-| Joelle Jee| [GSE36980](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE36980) | Expression data from post mortem Alzheimer's disease brains| &#x2713; |
+| Joelle Jee| [GSE40266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40266) | Expression data from TGF-beta-treated human ovarian fibroblasts| &#x2713; |
 
