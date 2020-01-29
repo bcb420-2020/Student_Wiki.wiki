@@ -50,7 +50,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | Mit Patel | [GSE49800](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE49800) | Obstructive sleep apnea response to continuous positive airway pressure treatment: leukocytes | Does this data set have processed data or only RAW? |
 | Shiyun Tang | [GSE41816](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41816) | Gene expression profiling of MDA231, BT549, and SUM159PT cells after selumetinib treatment or DUSP4 siRNA knockdown | Does this data set have processed data or only RAW? |
 | Bruno Pereira | [GSE31729](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31729) | Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients| &#x2713; |
-| Yining Ding | [GSE76326](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76326) | Role of OSGIN1 in Mediating Smoking-induced Autophagy in the Human Airway Epithelium [RNA-Seq] | Does this data set have processed data or only RAW? |
+| Yining Ding | [GSE97668](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97668) | |
 | Gang Peng | [GSE109161](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109161) | 	Comparison of transcriptional changes after CD28/CD3z and 4-1BB/CD3z chimeric antigen receptor ligation| Does this data set have processed data or only RAW? |
 | Dina Issakova | [GSE77938](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77938) | 	Comparison of transcriptional changes in human corneas with and without keratoconus, a common cause of nearsightedness| &#x2713; |
 | Yiqiu Tang | [GSE107637](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637) | RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer | &#x2713;|
@@ -62,4 +62,3 @@ This repository wiki will be the main location for wiki updates by students in t
 | Justin Chee | [GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972) | Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes |
 | Yuexin Yu | [GSE66486](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66486) | Response of IRF7-deficient peripheral blood mononuclear cells to pH1N1 influenza virus infection |
 | Daniel Fusca | [GSE125066](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066) | Effect of Toxoplasma gondii efector TgIST on global transcriptome of human foreskin fibroblasts (HFFs) upon type I IFN activation | 
-
