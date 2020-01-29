@@ -61,3 +61,5 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dianna McAllister| [GSE66306](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66306) || 
 | Justin Chee | [GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972) | Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes |
 | Yuexin Yu | [GSE66486](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66486) | Response of IRF7-deficient peripheral blood mononuclear cells to pH1N1 influenza virus infection |
+| Daniel Fusca | [GSE125066](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066) | Effect of Toxoplasma gondii efector TgIST on global transcriptome of human foreskin fibroblasts (HFFs) upon type I IFN activation | 
+
