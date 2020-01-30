@@ -58,8 +58,8 @@ This repository wiki will be the main location for wiki updates by students in t
 | Joelle Jee| [GSE40266](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE40266) | Expression data from TGF-beta-treated human ovarian fibroblasts| Good to go. Looks okay but you sure you want to use microarray?
 | Michael Apostolides| [GSE77108](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77108) | HDAC inhibitor SAHA reverses inflammatory gene expression in diabetic endothelial cells| Good to go
 | Dianna McAllister| [GSE66306](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66306) || Good to go
-| Justin Chee | [GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972) | Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes |
-| Yuexin Yu | [GSE66486](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66486) | Response of IRF7-deficient peripheral blood mononuclear cells to pH1N1 influenza virus infection |
+| Justin Chee | [GSE111972](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972) | Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes | Good to go.
+| Yuexin Yu | [GSE66486](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66486) | Response of IRF7-deficient peripheral blood mononuclear cells to pH1N1 influenza virus infection | Good to go, but why not RNA-seq?
 | Daniel Fusca | [GSE125066](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066) | Effect of Toxoplasma gondii efector TgIST on global transcriptome of human foreskin fibroblasts (HFFs) upon type I IFN activation | 
 | Yining Ding | [GSE97668](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97668) | Rhinovirus infection results in stronger and more persistent genomic dysregulation: evidence for altered innate immune response in asthmatics at baseline, early in infection, and during convalescence|
 | Luke Zhang | [GSE68849](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE68849) | Impact of influenza A on human plasmacytoid dendritic cells (pDC) gene expression |
