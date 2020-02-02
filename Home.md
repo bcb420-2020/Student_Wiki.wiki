@@ -66,3 +66,4 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiayan Wang | [GSE113964](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113964) | Sequencing based maternal whole blood expression changes with gestational age and labor in normal pregnancy | 
 | Priyanka Narasimhan | [GSE95573](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE95573) | Whole transcriptome analysis of PBMCs stimulated with either a P. aeruginosa phage PNM lysate or with its bacterial host P. aeruginosa |
 | Alison Wu | [GSE87517](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87517) | Gene expression profiles of leukocytes in normal breast tissues, DCIS, and HER2+ and IDC during breast tumor progression |
+| Sotaro Hirai | [GSE94335](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE94335) | Fatal Asthma and Non-Asthma Donor-Derived Airway Smooth Muscle Transcriptome Response to Glucocorticoid Treatment
