@@ -72,4 +72,5 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dae-Won Gong | [GSE74928](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE74928) | XX-650-23, an inhibitor of CREB-CBP interaction, effect on acute myeloid leukemia cell line | |
 | Yuexin Yu | [GSE64744](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64744) | Small RNA profiling reveals deregulated PTEN/PI3K/Akt pathway in asthmatic bronchial smooth muscle cells | |
 | Jiayan Wang | [GSE113493](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113493) | Global transcriptional profiling changes upon knockdown of G9a in human non-small cell lung cancer cells | |
+| Joshua Efe | [GSE117844](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117844) | Does osteogenic potential of clonal human bone marrow mesenchymal stem/stromal cells correlate with their vascular supportive ability? | |
 
