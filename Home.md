@@ -78,3 +78,4 @@ This repository wiki will be the main location for wiki updates by students in t
 | Jiayan Wang | [GSE113493](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113493) | Global transcriptional profiling changes upon knockdown of G9a in human non-small cell lung cancer cells | |
 | Fanxing Bu | [GSE111958](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111958) | Transcriptional profile of human STAT1-/- fibroblasts expressing LY6E or empty control vector | |
 | Haoan Wang | [GSE125664](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664) | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons | |
+| Arshia Mahmoodi | [GSE103906](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE103906) | Gene expression analysis of chimeric antigen receptor-transduced T cells after antigenic stimulation | |
