@@ -77,4 +77,4 @@ This repository wiki will be the main location for wiki updates by students in t
 | Dimitrije Ratkov | [GSE141220](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141220) | Nascent transcriptomics reveal cellular pro-lytic factors upregulated upstream of the latency-to-lytic switch protein of Epstein-Barr virus |  |
 | Jiayan Wang | [GSE113493](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113493) | Global transcriptional profiling changes upon knockdown of G9a in human non-small cell lung cancer cells | |
 | Fanxing Bu | [GSE111958](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111958) | Transcriptional profile of human STAT1-/- fibroblasts expressing LY6E or empty control vector | |
-| Haoan Wang | [GSE125664]https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons | |
+| Haoan Wang | [GSE125664](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664) | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons | |
