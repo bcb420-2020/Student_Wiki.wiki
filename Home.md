@@ -75,3 +75,5 @@ This repository wiki will be the main location for wiki updates by students in t
 | Joshua Efe | [GSE117844](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117844) | Does osteogenic potential of clonal human bone marrow mesenchymal stem/stromal cells correlate with their vascular supportive ability? | |
 | Darren Chan | [GSE120891](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120891) | Differential expression of genes in fibroblasts and epithelial cells infected with dsDNA viruses | |
 | Dimitrije Ratkov | [GSE141220](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141220) | Nascent transcriptomics reveal cellular pro-lytic factors upregulated upstream of the latency-to-lytic switch protein of Epstein-Barr virus |  |
+| Jiayan Wang | [GSE113493](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113493) | Global transcriptional profiling changes upon knockdown of G9a in human non-small cell lung cancer cells | |
+
