@@ -79,3 +79,4 @@ This repository wiki will be the main location for wiki updates by students in t
 | Fanxing Bu | [GSE111958](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111958) | Transcriptional profile of human STAT1-/- fibroblasts expressing LY6E or empty control vector | |
 | Haoan Wang | [GSE125664](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664) | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons | |
 | Arshia Mahmoodi | [GSE58867](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE58867) | 	Transcriptional signature of Th17 cells expressing ICOS-based CARs | |
+| Bihan Zhu | [GSE109841](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109841) | Heterogeneous maintenance of human tissue-resident memory T cells based on efflux capacities | |
