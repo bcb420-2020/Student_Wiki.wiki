@@ -80,4 +80,3 @@ This repository wiki will be the main location for wiki updates by students in t
 | Haoan Wang | [GSE125664](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664) | Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons | |
 | Arshia Mahmoodi | [GSE135511](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135511) | 	Gene expression profiling of multiple sclerosis brain samples | |
 | Bihan Zhu | [GSE139242](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139242) | Transcriptome profiling of human thymic and peripheral blood CD4 + and CD8+ T cells, using RNA-seq | |
-| Emily Ayala | [GSE81268](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81268) | Unexpected Innovative Early Diagnosis in Autism Spectrum Disorder: Premature Tooth Eruption in ADNP-Mutated Children | |
