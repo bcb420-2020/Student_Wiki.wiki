@@ -1,0 +1,357 @@
+__TOC__
+= Student Wiki =
+
+This repository wiki will be the main location for wiki updates by students in the course bcb420.
+
+'''Please submit an issue on this repository with your github name for access to course materials here'''
+
+== Student Pages ==
+
+{|
+!width="33%"| Student Name
+!width="33%"| Link to Wiki/Journal
+!width="33%"| Link to Repo
+|-
+| Example Student
+| https://github.com/bcb420-2020/ExampleStudent/wiki
+| https://github.com/bcb420-2020/ExampleStudent
+|-
+| Dina Issakova
+| https://github.com/bcb420-2020/student_dinaIssakova/wiki
+| https://github.com/bcb420-2020/student_dinaIssakova
+|-
+| Mit Patel
+| https://github.com/bcb420-2020/student_mitp19/wiki
+| https://github.com/bcb420-2020/student_mitp19
+|-
+| Dianna McAllister
+| https://github.com/bcb420-2020/student_diannamcallister/wiki
+| https://github.com/bcb420-2020/student_diannamcallister
+|-
+| Shiyun Tang
+| https://github.com/bcb420-2020/student_sealigu/wiki
+| https://github.com/bcb420-2020/student_sealigu
+|-
+| Yining Ding
+| https://github.com/bcb420-2020/student_helen307/wiki
+| https://github.com/bcb420-2020/student_helen307
+|-
+| Sotaro Hirai
+| https://github.com/bcb420-2020/student_sotaro0214/wiki
+| https://github.com/bcb420-2020/student_sotaro0214
+|-
+| Bihan Zhu
+| https://github.com/bcb420-2020/student_Norisama/wiki
+| https://github.com/bcb420-2020/student_Norisama
+|-
+| Dong Hoon Han
+| https://github.com/bcb420-2020/student_Crystalizeee-/wiki
+| https://github.com/bcb420-2020/student_Crystalizeee-
+|-
+| Jongmin Lim
+| https://github.com/bcb420-2020/student_jmlim2/wiki
+| https://github.com/bcb420-2020/student_jmlim2
+|-
+| Minh An Ho
+| https://github.com/bcb420-2020/student_minhanho/wiki
+| https://github.com/bcb420-2020/student_minhanho
+|-
+| Michael Apostolides
+| https://github.com/bcb420-2020/student_apostonaut/wiki
+| https://github.com/bcb420-2020/student_apostonaut
+|-
+| Chris Fernandez
+| https://github.com/bcb420-2020/student_c-fern/wiki
+| https://github.com/bcb420-2020/student_c-fern
+|-
+| Gang Peng
+| https://github.com/bcb420-2020/student_Kevinpen/wiki
+| https://github.com/bcb420-2020/student_Kevinpen
+|-
+| Jiayan Wang
+| https://github.com/bcb420-2020/student_dxjasmine/wiki
+| https://github.com/bcb420-2020/student_dxjasmine
+|-
+| Darren Chan
+| https://github.com/bcb420-2020/student_DC123456789/wiki
+| https://github.com/bcb420-2020/student_DC123456789
+|-
+| Luka Trkla
+| https://github.com/bcb420-2020/student_lukatrkla/wiki
+| https://github.com/bcb420-2020/student_lukatrkla
+|-
+| Fanxing Bu
+| https://github.com/bcb420-2020/student_LoadingBFX/wiki
+| https://github.com/bcb420-2020/student_LoadingBFX
+|-
+| Daniel Fusca
+| https://github.com/bcb420-2020/student_fuscada2/wiki
+| https://github.com/bcb420-2020/student_fuscada2
+|-
+| Yuexin Yu
+| https://github.com/bcb420-2020/student_MichelleMengzhi/wiki
+| https://github.com/bcb420-2020/student_MichelleMengzhi
+|-
+| Yi Fei Huang
+| https://github.com/bcb420-2020/student_hyf97ca/wiki
+| https://github.com/bcb420-2020/student_hyf97ca
+|-
+| Justin Chee
+| https://github.com/bcb420-2020/student_cheejus2/wiki
+| https://github.com/bcb420-2020/student_cheejus2
+|-
+| Dae-Won (Sean) Gong
+| https://github.com/bcb420-2020/student_sgong101/wiki
+| https://github.com/bcb420-2020/student_sgong101
+|-
+| Joshua Efe
+| https://github.com/bcb420-2020/student_joshua/wiki
+| https://github.com/bcb420-2020/student_joshua
+|-
+| Bruno Pereira
+| https://github.com/bcb420-2020/student_brucosper/wiki
+| https://github.com/bcb420-2020/student_brucosper
+|-
+| Luke Zhang
+| https://github.com/bcb420-2020/student_LZhang98/wiki
+| https://github.com/bcb420-2020/student_LZhang98
+|-
+| Haoan Wang
+| https://github.com/bcb420-2020/student_wangtiananyiyi/wiki
+| https://github.com/bcb420-2020/student_wangtiananyiyi
+|-
+| Joelle Jee
+| https://github.com/bcb420-2020/student_JoelleJee/wiki
+| https://github.com/bcb420-2020/student_JoelleJee
+|-
+| Yuhan Hu
+| https://github.com/bcb420-2020/student_HU-YH/wiki
+| https://github.com/bcb420-2020/student_HU-YH
+|-
+| Arshia Mahmoodi
+| https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki
+| https://github.com/bcb420-2020/student_ArshiaMahmoodi
+|-
+| Priyanka Narasimhan
+| https://github.com/bcb420-2020/student_narasi15/wiki
+| https://github.com/bcb420-2020/student_narasi15
+|-
+| Emily Ayala
+| https://github.com/bcb420-2020/student_ayalaemmylou/wiki
+| https://github.com/bcb420-2020/student_ayalaemmylou
+|-
+| Alison Wu
+| https://github.com/bcb420-2020/student_alisonwu19/wiki
+| https://github.com/bcb420-2020/student_alisonwu19
+|-
+| Yiqiu Tang
+| https://github.com/bcb420-2020/student_yiqiutang-/wiki
+| https://github.com/bcb420-2020/student_yiqiutang-
+|-
+| Dimitrije Ratkov
+| https://github.com/bcb420-2020/student_ratkovdi/wiki
+| https://github.com/bcb420-2020/student_ratkovdi
+|}
+
+== Assignment #1 - Sign up page ==
+
+{|
+!width="25%"| Student Name
+!width="25%"| GEO ID and link
+!width="25%"| Dataset Name
+!width="25%"| Notes from RI or OW
+|-
+| Example Student
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE70072 GSE70072]
+| Apoptosis enhancing drugs overcome innate platinum resistance in CA125 negative tumor initiating populations of high grade serous ovarian cancer
+|
+|-
+| Mit Patel
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE108539 GSE108539]
+| Transcriptomic analyses reveal rhythmic and CLOCK-driven pathways in human skeletal muscle
+| Changed dataset to one with processed raw counts (Mit)
+|-
+| Shiyun Tang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE41816 GSE41816]
+| Gene expression profiling of MDA231, BT549, and SUM159PT cells after selumetinib treatment or DUSP4 siRNA knockdown
+| Does this data set have processed data or only RAW? - I change into this dataset, it has processed data at the bottom of the page - Shiyun
+|-
+| Bruno Pereira
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE31729 GSE31729]
+| Lack of effect in desensitization with intravenous immunoglobulin and rituximab in highly-sensitized patients
+| ✓
+|-
+| Gang Peng
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109161 GSE109161]
+| Comparison of transcriptional changes after CD28/CD3z and 4-1BB/CD3z chimeric antigen receptor ligation
+| Does this data set have processed data or only RAW? (Owen) From a quick look it looks like they have raw counts, which can be dealt with given what was went over in lecture
+|-
+| Dina Issakova
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77938 GSE77938]
+| Comparison of transcriptional changes in human corneas with and without keratoconus, a common cause of nearsightedness
+| ✓
+|-
+| Yiqiu Tang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE107637 GSE107637]
+| RUVBL1/RUVBL2 ATPase Activity Drives PAQosome Maturation, DNA Replication and Radioresistance in Lung Cancer
+| ✓
+|-
+| Dong Hoon Han
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96578 GSE96578]
+| Transcriptional profiles of CD8+ T cells from peripheral blood of melanoma patients before and after anti-PD1 therapy
+| Changed to Human
+|-
+| Jongmin Lim
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE116124 GSE116124]
+| Patient-Specific iPSC-Derived Astrocytes Contribute to Non-Cell-Autonomous Neurodegeneration in Parkinson’s Disease
+| ✓
+|-
+| Joelle Jee
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE121992 GSE121992]
+| Disruption of the MBD2-NuRD complex but not MBD3-NuRD induces high level HbF expression in human adult erythroid cells
+| ✓
+|-
+| Michael Apostolides
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE77108 GSE77108]
+| HDAC inhibitor SAHA reverses inflammatory gene expression in diabetic endothelial cells
+| Good to go
+|-
+| Dianna McAllister
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66306 GSE66306]
+| Impact of bariatric surgery on RNA-seq gene expression profiles of peripheral monocytes in humans
+| Good to go
+|-
+| Justin Chee
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111972 GSE111972]
+| Transcriptional profiling of human microglia reveals grey-white matter heterogeneity and multiple sclerosis-associated changes
+| Good to go.
+|-
+| Yuexin Yu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE66486 GSE66486]
+| Response of IRF7-deficient peripheral blood mononuclear cells to pH1N1 influenza virus infection
+| Good to go, but why not RNA-seq?
+|-
+| Daniel Fusca
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125066 GSE125066]
+| Effect of Toxoplasma gondii efector TgIST on global transcriptome of human foreskin fibroblasts (HFFs) upon type I IFN activation
+| Looks like they put in several condition combinations. Looks like the IFN-B signal is strong enough to have that as your 2 class comparison, but you’ll have to take not of how the other conditions affect your results. Good to go, but feel free to choose a somewhat simpler dataset if you’d like
+|-
+| Yining Ding
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE84054 GSE84054]
+| Transcriptome profiling of ER+ breast cancer primary tumor and its tumorsphere derivative
+| ✓
+|-
+| Luke Zhang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE110021 GSE110021]
+| RNA-Seq analysis of genes and pathways involved in the TGF-β-driven transformation of fibroblasts to myofibroblasts
+| Good to go. Looks good, but why not use RNA-seq? <br> <br> Luke: Updated – switched to an RNAseq experiment.
+|-
+| Jiayan Wang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113964 GSE113964]
+| Sequencing based maternal whole blood expression changes with gestational age and labor in normal pregnancy
+| Check to make sure there are at least two conditions that can be compared in this dataset. They have multiple platforms that they test on but it is unclear if they have any different states.
+|-
+| Priyanka Narasimhan
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE136864 GSE136864]
+| Cellular response to protein-conjugated nanoparticles
+| There is no raw counts data associated with this dataset that I can see. <br> Pri: Just switched over to another dataset, is this one okay?
+|-
+| Alison Wu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE87517 GSE87517]
+| Gene expression profiles of leukocytes in normal breast tissues, DCIS, and HER2+ and IDC during breast tumor progression
+| ✓
+|-
+| Sotaro Hirai
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125150 GSE125150]
+| RNA-seq of human iPS derived macrophages with or without KLF1- transcription factor Activation
+| ✓
+|-
+| Minh An Ho
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113165 GSE113165]
+| Using RNA sequencing to examine age-dependent skeletal muscle transcriptome response to bed rest-induced atrophy, and age independent disuse-induced insulin resistance
+| ✓
+|-
+| Yi Fei Huang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120200 GSE120200]
+| Gene expression profiling of neural crest progenitor cultures derived from human embryonic stem cells carrying nonsense mutations in the Polycomb gene ASXL1 [HOM]
+|
+|-
+| Dae-Won Gong
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE106169 GSE106169]
+| Polyol pathway links glucose metabolism to the aggressiveness of cancer cells
+|
+|-
+| Yuexin Yu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE64744 GSE64744]
+| Small RNA profiling reveals deregulated PTEN/PI3K/Akt pathway in asthmatic bronchial smooth muscle cells
+|
+|-
+| Joshua Efe
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115789 GSE115789]
+| Ubiquitin-specific protease USP34 controls osteogenic differentiation and bone formation by regulating BMP2 signaling
+|
+|-
+| Darren Chan
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE120891 GSE120891]
+| Differential expression of genes in fibroblasts and epithelial cells infected with dsDNA viruses
+|
+|-
+| Dimitrije Ratkov
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141220 GSE141220]
+| Nascent transcriptomics reveal cellular pro-lytic factors upregulated upstream of the latency-to-lytic switch protein of Epstein-Barr virus
+|
+|-
+| Jiayan Wang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE113493 GSE113493]
+| Global transcriptional profiling changes upon knockdown of G9a in human non-small cell lung cancer cells
+|
+|-
+| Fanxing Bu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE111958 GSE111958]
+| Transcriptional profile of human STAT1-/- fibroblasts expressing LY6E or empty control vector
+|
+|-
+| Haoan Wang
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE125664 GSE125664]
+| Serotonin-induced hyperactivity in SSRI-resistant major depressive disorder patient-derived neurons
+|
+|-
+| Arshia Mahmoodi
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135511 GSE135511]
+| Gene expression profiling of multiple sclerosis brain samples
+|
+|-
+| Bihan Zhu
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139242 GSE139242]
+| Transcriptome profiling of human thymic and peripheral blood CD4 + and CD8+ T cells, using RNA-seq
+|
+|-
+| Emily Ayala
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81475 GSE81475]
+| Zika Virus Disrupts Phospho-TBK1 Localization and Mitosis in Human Neural Stem Cell Model Systems
+|
+|}
+
+== Homework Assignment - Due February 11, 2020 ==
+
+# Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
+# '''Record  this annotation source in your journal and add it to the list of annotation sources below.'''
+# Find out the following information:
+
+#* What sort of data is it? What sort of information does it offer us?
+#* When and where was it published? Was it published?
+#* Is this annotation set updated regularly or is it a static source?
+#* Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+#* How is the data formatted and released? Does it exist in some sort of standard file format?
+#*  What identifiers are associated with these annotations?
+
+== Annotation Resources ==
+
+{|
+!width="50%"| Annotation Resource
+!width="50%"| Student
+|-
+| [https://github.com/bcb420-2020/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
+| Example Student
+|}
+
