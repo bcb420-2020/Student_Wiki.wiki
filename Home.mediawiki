@@ -353,6 +353,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/ExampleStudent/wiki/Gene-Ontology---example-annotation-resource Gene Ontology(GO) ]
 | Example Student
+|-
 | [https://github.com/bcb420-2020/student_hyf97ca/wiki/GENCODE GENCODE ]
 | Yi Fei Huang
 |}
