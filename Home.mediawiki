@@ -369,4 +369,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_diannamcallister/wiki/Journal-Entry-%233:-Annotation-Dataset UCSC]
 | Dianna McAllister
+|-
+| [https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%235:-theSEED theSEED]
+| Minh An Ho
 |}
