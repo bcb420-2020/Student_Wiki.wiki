@@ -362,4 +362,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_alisonwu19/wiki/Kegg Kegg ]
 | Yining Ding
+|-
+| [https://www.gsea-msigdb.org/gsea/index.jsp GSEA ]
+| Michael Apostolides
 |}
