@@ -356,6 +356,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_hyf97ca/wiki/GENCODE GENCODE ]
 | Yi Fei Huang
+|-
 | [https://github.com/bcb420-2020/student_alisonwu19/wiki/Ensembl Ensembl ]
 | Alison Wu
 |}
