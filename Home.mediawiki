@@ -360,6 +360,6 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://github.com/bcb420-2020/student_alisonwu19/wiki/Ensembl Ensembl ]
 | Alison Wu
 |-
-| [https://github.com/bcb420-2020/student_helen307/wiki/Pfam Pfam ]
+| [https://www.genome.jp/kegg/annotation/ Kegg ]
 | Yining Ding
 |}
