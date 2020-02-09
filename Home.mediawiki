@@ -375,4 +375,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_fuscada2/wiki/Journal-Entry-5:-OrthoDB OrthoDB]
 | Daniel Fusca
+|-
+| OMIM: Online Mendelian Inheritance in Man
+| Dina Issakova
 |}
