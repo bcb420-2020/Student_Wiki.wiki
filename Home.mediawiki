@@ -381,4 +381,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_Kevinpen/wiki/Annotation-data-set-resource refTSS]
 | Gang Peng
+|-
+| [https://github.com/bcb420-2020/student_jmlim2/wiki/Homework-Assignment-1]
+| Jongmin Lim
 |}
