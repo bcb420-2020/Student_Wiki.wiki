@@ -330,6 +330,10 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE81475 GSE81475]
 | Zika Virus Disrupts Phospho-TBK1 Localization and Mitosis in Human Neural Stem Cell Model Systems
 |
+|-
+|Yuhan Hu
+|[https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE114260 GSE114260]
+|ERα-mediated cell cycle progression is an important requisite for CDK4/6 inhibitor response in HR+ breast cancer
 |}
 
 == Homework Assignment - Due February 11, 2020 ==
@@ -384,4 +388,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_MichelleMengzhi/wiki/HW%231-UniProt UniProt]
 | Yuexin Yu
+|-
+|[https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment HCSGD]
+|Yuhan Hu
 |}
