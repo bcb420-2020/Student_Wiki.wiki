@@ -391,4 +391,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |[https://github.com/bcb420-2020/student_HU-YH/wiki/Homework-Assignment HCSGD]
 |Yuhan Hu
+|-
+|[https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%235:-CTD CTD]
+| Minh An Ho
+|-
 |}
