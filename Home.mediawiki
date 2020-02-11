@@ -395,6 +395,16 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://github.com/bcb420-2020/student_minhanho/wiki/Journal-Entry-%235:-CTD CTD]
 | Minh An Ho
 |-
-|[https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-5---Homework-1---Gene-Annotation-Software:-Segway Segway]
-| Mit Patel
-|}
+|[https://github.com/bcb420-2020/student_LoadingBFX/wiki/Homework1 TCGA]
+|Fanxing Bu
+|-
+|[https://github.com/bcb420-2020/student_Crystalizeee-/wiki/RefEx-Annotation-Data-Set RefEx]
+| Dong Hoon Han
+|-
+|[https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/PDB-(-Protein-Data-Bank) RCSB_PDB]
+| Haoan Wang 
+|-
+| [https://github.com/bcb420-2020/student_sotaro0214/wiki/SIGNOR SIGNOR]
+| Sotaro Hirai
+|-}
+
