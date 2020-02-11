@@ -415,5 +415,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |[https://github.com/bcb420-2020/student_DC123456789/wiki/Entry-4---Homework-Assignment NucMap]
 | Darren Chan 
+|-
+|[https://github.com/bcb420-2020/student_ayalaemmylou/wiki/Journal-Entry:-Homework-Assignment HumanProteinAtlas]
+| Emily
 |}
 
