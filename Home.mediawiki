@@ -400,4 +400,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |[https://github.com/bcb420-2020/student_Crystalizeee-/wiki/RefEx-Annotation-Data-Set RefEx]
 | Dong Hoon Han
-|[https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Homewok-1:-Finding-Annotation-database---refseq Refseq]}
+|-
+|[https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/Homewok-1:-Finding-Annotation-database---refseq    Refseq]
+| Haoan Wang 
+
+}
