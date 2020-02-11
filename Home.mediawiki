@@ -427,5 +427,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_dxjasmine/wiki/Gene_annotation_dataset MalaCards]
 | Jiayan Wang
+|-
+| [https://github.com/bcb420-2020/student_Norisama/wiki/HW1-CCDS CCDS]
+| Bihan Zhu
 |}
 
