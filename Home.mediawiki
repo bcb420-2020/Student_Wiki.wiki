@@ -412,5 +412,5 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |[https://github.com/bcb420-2020/student_cheejus2/wiki/Course-Journal#4-homework-1---allen-brain-institute Allen Brain Institute]
 | Justin Chee
--}
+|-}
 
