@@ -421,5 +421,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 |[https://github.com/bcb420-2020/student_LZhang98/wiki/J5 COSMIC]
 | Luke Zhang
+|-
+| [https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki/The-Chromosome-7-Annotation-Project----Homework-Assignment]}
+| Arshia Mahmoodi
 |}
 
