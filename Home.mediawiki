@@ -401,7 +401,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://github.com/bcb420-2020/student_Crystalizeee-/wiki/RefEx-Annotation-Data-Set RefEx]
 | Dong Hoon Han
 |-
-|[https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/PDB-(-Protein-Data-Bank) PDB]
+|[https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/PDB-(-Protein-Data-Bank) RCSB_PDB]
 | Haoan Wang 
 |-
 | SIGNOR
