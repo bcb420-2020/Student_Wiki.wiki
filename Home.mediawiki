@@ -406,5 +406,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_sotaro0214/wiki/SIGNOR SIGNOR]
 | Sotaro Hirai
+|-
+|[https://github.com/bcb420-2020/student_mitp19/wiki/Journal-Entry-5---Homework-1---Gene-Annotation-Software:-Segway Segway]
+| Mit Patel
 |-}
 
