@@ -425,7 +425,7 @@ This repository wiki will be the main location for wiki updates by students in t
 | [https://github.com/bcb420-2020/student_ArshiaMahmoodi/wiki/The-Chromosome-7-Annotation-Project----Homework-Assignment The Chromosome 7 Annotation Project]
 | Arshia Mahmoodi
 |-
-| [https://github.com/bcb420-2020/student_dxjasmine/wiki/Gene_annotation_datasetMalaCards]
+| [https://github.com/bcb420-2020/student_dxjasmine/wiki/Gene_annotation_dataset MalaCards]
 | Jiayan Wang
 |}
 
