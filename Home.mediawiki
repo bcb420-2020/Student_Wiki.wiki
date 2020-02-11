@@ -404,7 +404,7 @@ This repository wiki will be the main location for wiki updates by students in t
 |[https://github.com/bcb420-2020/student_wangtiananyiyi/wiki/PDB-(-Protein-Data-Bank) RCSB_PDB]
 | Haoan Wang 
 |-
-| [https://github.com/bcb420-2020/student_sotaro0214/wiki/1.-Annotation-Data-Set SIGNOR]
+| [https://github.com/bcb420-2020/student_sotaro0214/wiki/SIGNOR SIGNOR]
 | Sotaro Hirai
 |-}
 
