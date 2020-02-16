@@ -434,7 +434,7 @@ This repository wiki will be the main location for wiki updates by students in t
 
 == Homework Assignment - Due February 25, 2020 ==
 
-Use this list of genes:[ genelist.txt] as your query set and run a [https://biit.cs.ut.ee/gprofiler/gost g:profiler] enrichment analysis with the following parameters:
+Use this list of genes:[https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt genelist.txt] as your query set and run a [https://biit.cs.ut.ee/gprofiler/gost g:profiler] enrichment analysis with the following parameters:
 * Data sources : Reactome, Go biologoical process, and Wiki pathways
 * Multiple hypothesis testing - Benjamini hochberg
 
