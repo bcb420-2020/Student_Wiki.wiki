@@ -430,6 +430,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_Norisama/wiki/HW1-CCDS CCDS]
 | Bihan Zhu
+|-
+| [https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set KEGG]
+| Shiyun Tang
 |}
 
 == Homework Assignment - Due February 25, 2020 ==
