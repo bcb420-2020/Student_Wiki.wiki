@@ -433,7 +433,10 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_sealigu/wiki/Journal-%234-Annotation-Data-Set KEGG]
 | Shiyun Tang
-|}
+|-
+| [https://github.com/bcb420-2020/student_narasi15/wiki/5%E2%80%94-GeneCards,-The-Human-Gene-DB]
+| Priyanka Narasimhan
+}
 
 == Homework Assignment - Due February 25, 2020 ==
 
