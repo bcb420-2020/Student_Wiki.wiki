@@ -436,6 +436,9 @@ This repository wiki will be the main location for wiki updates by students in t
 |-
 | [https://github.com/bcb420-2020/student_narasi15/wiki/5%E2%80%94-GeneCards,-The-Human-Gene-DB GeneCards]
 | Priyanka Narasimhan
+|-
+| [https://github.com/bcb420-2020/student_joshua/wiki/KAAS-(KEGG-Automatic-Annotation-Server) KAAS (KEGG Automatic Annotation Server) ]
+| Joshua Efe
 |}
 
 == Homework Assignment - Due February 25, 2020 ==
