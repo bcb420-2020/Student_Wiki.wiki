@@ -287,8 +287,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Joshua Efe
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE115789 GSE115789]
-| Ubiquitin-specific protease USP34 controls osteogenic differentiation and bone formation by regulating BMP2 signaling
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117829 GSE117829]
+| Development and Validation of a Simplified Method to Generate Human Microglia from Pluripotent Stem Cells
 |
 |-
 | Darren Chan
