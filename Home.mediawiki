@@ -287,8 +287,8 @@ This repository wiki will be the main location for wiki updates by students in t
 |
 |-
 | Joshua Efe
-| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE117829 GSE117829]
-| Development and Validation of a Simplified Method to Generate Human Microglia from Pluripotent Stem Cells
+| [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE72055 GSE72055]
+| Human telomerase RNA processing and quality control
 |
 |-
 | Darren Chan
